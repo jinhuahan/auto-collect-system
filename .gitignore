@@ -1,0 +1,12 @@
+Objects/
+Listings/
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.bak
+*.dep
+*.uvguix.*
